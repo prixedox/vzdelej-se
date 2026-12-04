@@ -81,18 +81,17 @@ Choose one, based on data, not on all at once:
 
 - **Physics in stage format.** `velocity-as-slope` is the existing pilot. Physics is not a
   state maturita subject, so its audience is mainly gymnázium classes and teachers.
-- **ZŠ entrance exam math.** About 125 000 pupils a year sit the jednotná přijímací zkouška,
-  a bigger audience than maturita math, but it needs new content at a lower level.
 - **Non-developer authoring.** Only if teachers want to contribute. Chapters are TypeScript
   today, so only a developer can write one.
-- **Sustainability.** Options: stay free; Creative Commons OER funded by grants (past MŠMT OP VVV
-  calls required CC BY or BY-SA; no current call found); school licences like Umíme to; donations. A paywall for
-  struggling students conflicts with principle 5 in the vision.
+
+Revenue work (entrance-exam pass, maturita pass, school licences) follows its own timeline in
+[business.md](business.md). Its demand test runs in March–April 2027, alongside Phase 2.
 
 ## Out of scope until a gate says otherwise
 
 - New subjects beyond math and physics.
-- Accounts, login or server-side progress.
+- Accounts, login or server-side progress for the free chapters. The paid layer needs only a
+  pass code; see [business.md](business.md).
 - An AI chat tutor inside the app.
 - Difficulty levels, streaks, tiers and other gamification from `PLAN.md`.
 
@@ -102,9 +101,9 @@ These need a decision from the project owner. The plan works with the defaults s
 
 | Decision | Default in this plan | Alternative |
 |---|---|---|
-| Primary audience | SŠ student stuck on a math topic, maturita first | Gymnázium only; ZŠ entrance exams; teachers first |
+| Primary audience | Free: SŠ student stuck on a math topic. Paid: parents before the ZŠ entrance exam | Gymnázium only; teachers first |
 | Empty subjects | Hide until content exists | Keep "Připravujeme" visible as a roadmap |
 | Domain | Buy one (e.g. `vzdelej.se`, if available) and keep GitHub Pages hosting | Stay on `prixedox.github.io/vzdelej-se` |
 | Analytics tool | Plausible or Umami (cookie-less) | None, feedback button only |
-| Business model | Free; consider grants later | School licences; donations |
+| Business model | Free aha chapters + paid exam passes + school licences ([business.md](business.md)) | Fully free with grants or donations |
 | Old deck chapters | Keep as practice after the stage | Convert all to stages over time; delete |

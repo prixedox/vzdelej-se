@@ -65,8 +65,10 @@ gymnázium**, where the failure rate is highest.
 with the class predicting before the reveal. Teachers are also the main distribution channel to
 students.
 
-**Not now:** ZŠ entrance exams (larger market, about 125 000 pupils a year, but different content),
-university math, and the five subjects that have no content yet.
+**Paying customer: the parent of a ZŠ pupil before the entrance exam** (about 125 000 pupils a
+year). The free audience above is the mission; this one funds it. See [business.md](business.md).
+
+**Not now:** university math, and the five subjects that have no content yet.
 
 ## Principles
 
@@ -75,7 +77,8 @@ university math, and the five subjects that have no content yet.
 3. **No shaming.** No percentage score or tier that confirms "I'm bad at math". Report what the
    student discovered instead.
 4. **One chapter, one aha, 10–15 minutes.** It must fit the evening before a test.
-5. **Free, no login, works on a phone.** The struggling student will not create an account.
+5. **The aha is free, with no login, and works on a phone.** The struggling student will not
+   create an account. Only exam prep (practice, plans, school tools) is paid.
 6. **Czech conventions.** Decimal comma, `tg`, `⟨a; b⟩`, CERMAT terminology.
 7. **Honest site.** Show only what exists. No promised features that are not built.
 
