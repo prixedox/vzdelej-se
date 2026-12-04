@@ -72,7 +72,7 @@ The funnel this needs, for lane A alone:
 - **Free users needed:** freemium edtech converts roughly 2–6 % of users to paid. At 3 %,
   800 sales need about 27 000 free users, or about 1 in 5 pupils in the cohort.
 - **Hardest part:** reaching that many users. Search, teachers and parent communities must
-  do most of the work; paid ads are the fallback.
+  do most of the work; paid ads are the fallback. Channel plan: [growth.md](growth.md).
 
 Payment fees take a few percent. 1.2 million Kč is below the Czech VAT registration threshold
 (2 million Kč since 2025; verify with an accountant). Income tax and the form of business
