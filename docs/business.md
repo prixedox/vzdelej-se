@@ -135,8 +135,8 @@ several thousand Kč every month. Check the current minimums with the accountant
 | Growth routine, about 6 hours a week for 70 weeks | about 420 |
 | **Total by April 2028** | **about 900–1 000 hours** |
 
-That is 110–125 working days. At 6 000 Kč per day, the value of that time is roughly
-700 000 Kč.
+That is 110–125 working days. Valued at 5 000–7 000 Kč per day, that time is worth roughly
+550 000–875 000 Kč.
 
 ### When it pays back
 
