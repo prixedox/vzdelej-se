@@ -102,6 +102,53 @@ Payment fees take a few percent. 1.2 million Kč is below the Czech VAT registra
 **If the demand test fails** (few pre-orders, few sign-ups), do not build the paid layer.
 Keep the site free and look at grants or school licences instead.
 
+## Costs until it pays back
+
+All figures are estimates. Prices of services are approximate and need checking before buying.
+
+### Cash, December 2026 to April 2028 (before the first real season)
+
+| Item | Estimate |
+|---|---|
+| Domain, 16 months | 300–600 Kč |
+| Hosting (GitHub Pages) and one serverless function (free tier) | 0 Kč |
+| Analytics (Plausible; Umami's free tier would be 0) | 0–4 000 Kč |
+| Email tool as the list grows to thousands | 5 000–15 000 Kč |
+| Lawyer: terms, privacy policy, CERMAT copyright question | 10 000–30 000 Kč |
+| Accountant and business registration | 5 000–15 000 Kč |
+| Rewards for the 5–7 pilot students | 2 000–4 000 Kč |
+| Conferences and travel | 2 000–5 000 Kč |
+| First ad test (January 2028) | 5 000 Kč |
+| **Total** | **about 30 000–80 000 Kč** |
+
+Payment fees (a few percent per sale) start only with the first sale. If the project becomes the
+main income instead of a side activity, mandatory OSVČ social and health insurance advances add
+several thousand Kč every month. Check the current minimums with the accountant.
+
+### Time, the real cost
+
+| Work | Hours |
+|---|---|
+| Phase 0–1: honest site, analytics, student pilot | about 60 |
+| Demand test: 3 entrance-exam chapters, waitlist, pre-order page | about 60 |
+| Paid layer: 15 chapters, practice sets, payments and pass codes | about 400 |
+| Growth routine, about 6 hours a week for 70 weeks | about 420 |
+| **Total by April 2028** | **about 900–1 000 hours** |
+
+That is 110–125 working days. At 6 000 Kč per day, the value of that time is roughly
+700 000 Kč.
+
+### When it pays back
+
+| Point | Cash | Including your time |
+|---|---|---|
+| Spring 2027, demand test passes (50 pre-orders × 490 Kč) | About 25 000 Kč in; covers part of the lawyer | Far behind |
+| April 2028, first season (200–300 passes) | 200 000–300 000 Kč in; **cash costs paid back** | About 400 000–500 000 Kč still behind |
+| 2029, second paid season (target 1.2 million Kč a year) | Profitable | **Time paid back during 2029**, if the targets hold |
+
+If the spring 2027 demand test fails, stop before the paid layer. The loss is then about
+10 000–20 000 Kč in cash and about 120 hours.
+
 ## Risks
 
 1. **Reach is the real bottleneck, not the product.** 27 000 free users from one cohort is a lot
