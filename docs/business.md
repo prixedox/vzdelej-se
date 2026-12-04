@@ -143,7 +143,7 @@ That is 110–125 working days. Valued at 5 000–7 000 Kč per day, that time i
 | Point | Cash | Including your time |
 |---|---|---|
 | Spring 2027, demand test passes (50 pre-orders × 490 Kč) | About 25 000 Kč in; covers part of the lawyer | Far behind |
-| April 2028, first season (200–300 passes) | 200 000–300 000 Kč in; **cash costs paid back** | About 400 000–500 000 Kč still behind |
+| April 2028, first season (200–300 passes) | 200 000–300 000 Kč in; **cash costs paid back** | About 300 000–700 000 Kč still behind |
 | 2029, second paid season (target 1.2 million Kč a year) | Profitable | **Time paid back during 2029**, if the targets hold |
 
 If the spring 2027 demand test fails, stop before the paid layer. The loss is then about
